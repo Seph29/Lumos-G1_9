@@ -4,6 +4,8 @@
   <img src="https://github.com/Seph29/Lumos-G1/blob/aade853dda2ed909629fa3b2e7afcab87efb9e8c/docs/logo.png" alt="Lumos G1 Logo"/>
   <br />
   <p><b>Lumos-G1_9 - Proof of concept for the INNIOASIS G1</b></p>
+  <p align="center">
+        <a href="https://discord.gg/3zbfaTNN7V"><img src="https://img.shields.io/discord/1212667787311456286?label=click%20and%20join%20us%20on%20Discord&logo=discord&style=for-the-badge&color=5865F2" alt="Discord"/></a></p>
 </div>
 
 ---
