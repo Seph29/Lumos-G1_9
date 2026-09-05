@@ -21,6 +21,8 @@ This new approach is PC-based and currently targets the following Android 9 buil
 * `G1-9_EN-V1.03-20260707`
 * `G1-9_MULTI-V3.01-20260720`
 
+**No release is available yet. Development is still in progress.**
+
 ---
 
 ## Screenshots
