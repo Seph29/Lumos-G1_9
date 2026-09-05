@@ -16,9 +16,7 @@ The original [Lumos-G1](https://github.com/Seph29/Lumos-G1) no longer works on t
 
 But there are always other ways. :D
 
-**Lumos-G1_9** is currently a proof of concept that enables application installation by applying the required system modifications.
-
-Supported Android 9 builds:
+This new approach is PC-based and currently targets the following Android 9 builds:
 
 * `G1-9_EN-V1.03-20260707`
 * `G1-9_MULTI-V3.01-20260720`
