@@ -31,7 +31,7 @@ This new approach is PC-based and currently targets the following Android 9 buil
 
 ## Screenshots
 <p align="center">
-  <img src="docs/imgs/flash_done.png" width="30%" />
+  <img src="docs/imgs/flash_done.png" />
 </p>
 
 <p align="center">
