@@ -69,10 +69,10 @@ INNIOASIS released an Android 9 update for the G1 with major changes to the firm
 
 | Firmware | Pack |
 |---|---|
-| `G1-9_EN-V1.03-20260707` | [download](https://github.com/Seph29/Lumos-G1_9/raw/main/packs/G1-9_EN-V1.03-20260707.lumospack) |
-| `G1-9_EN-V1.04-20260805` | [download](https://github.com/Seph29/Lumos-G1_9/raw/main/packs/G1-9_EN-V1.04-20260805.lumospack) |
-| `G1-9_MULTI-V3.01-20260720` | [download](https://github.com/Seph29/Lumos-G1_9/raw/main/packs/G1-9_MULTI-V3.01-20260720.lumospack) |
-| `G1-9_MULTI-V3.03-20260826` | [download](https://github.com/Seph29/Lumos-G1_9/raw/main/packs/G1-9_MULTI-V3.03-20260826.lumospack) |
+| `G1-9_EN-V1.03-20260707` | [download](https://github.com/Seph29/Lumos-G1_9/releases/download/packs/G1-9_EN-V1.03-20260707.lumospack) |
+| `G1-9_EN-V1.04-20260805` | [download](https://github.com/Seph29/Lumos-G1_9/releases/download/packs/G1-9_EN-V1.04-20260805.lumospack) |
+| `G1-9_MULTI-V3.01-20260720` | [download](https://github.com/Seph29/Lumos-G1_9/releases/download/packs/G1-9_MULTI-V3.01-20260720.lumospack) |
+| `G1-9_MULTI-V3.03-20260826` | [download](https://github.com/Seph29/Lumos-G1_9/releases/download/packs/G1-9_MULTI-V3.03-20260826.lumospack) |
 
 ---
 
