@@ -1,0 +1,31 @@
+Lumos-G1_9 End-User License Agreement (Freeware)
+
+Copyright (c) 2026 seph29. All rights reserved.
+
+Lumos-G1_9 ("the Software") is distributed free of charge for personal,
+non-commercial use.
+
+You are granted a personal, non-exclusive, non-transferable license to
+download, install and run the compiled application for its intended purpose.
+
+You may NOT:
+  - sell, rent, lease, sublicense or redistribute the Software or any part
+    of it;
+  - reverse engineer, decompile or disassemble the Software, except to the
+    extent this restriction is prohibited by applicable law;
+  - modify, adapt, translate or create derivative works from the Software;
+  - remove or alter any copyright, trademark or attribution notice.
+
+The source code is not published and remains the sole property of the author.
+
+Third-party components keep their own licenses. This application is built with
+the Slint UI toolkit (https://slint.dev), used under the Slint Royalty-free
+License. External binaries bundled or downloaded by the application (adb,
+fastboot, TWRP, and optional packages) keep their respective licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

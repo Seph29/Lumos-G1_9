@@ -114,7 +114,7 @@ Click **Show log** in the app and send its content. If needed, reflash the origi
 
 The app uses `adb` and `fastboot` from Google's Android SDK Platform-Tools, TWRP, and optionally Magisk, microG, F-Droid, Aurora Store, Lawnchair and WebView Mulch. These keep their own licences.
 
-Licence: MIT, see [LICENSE](LICENSE).
+Licence: freeware, closed source. See [LICENSE](LICENSE).
 
 ---
 
