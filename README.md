@@ -116,6 +116,10 @@ The app uses `adb` and `fastboot` from Google's Android SDK Platform-Tools, TWRP
 
 Licence: freeware, closed source. See [LICENSE](LICENSE).
 
+Built with the [Slint](https://slint.dev) UI toolkit.
+
+[![Made with Slint](https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png)](https://slint.dev)
+
 ---
 
 ⚠️ Use at your own risk. No warranty is provided.
