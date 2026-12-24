@@ -114,7 +114,7 @@ Click **Show log** in the app and send its content. If needed, reflash the origi
 
 | Component | Licence | File |
 |---|---|---|
-| [TWRP 3.3.1-0](https://github.com/TeamWin/android_bootable_recovery) | GPL-3.0, GPL-2.0 (kernel) | [img](third-party/twrp_g1.img) |
+| [TWRP 3.3.1-0](https://github.com/TeamWin/android_bootable_recovery) ([device tree](https://github.com/Seph29/android_device_lumos_g1)) | GPL-3.0, GPL-2.0 (kernel) | [img](third-party/twrp_g1.img) |
 | [Magisk 30.7](https://github.com/topjohnwu/Magisk/tree/v30.7) | GPL-3.0 | [zip](third-party/Magisk-v30.7.zip) |
 | [F-Droid 2.0.1](https://gitlab.com/fdroid/fdroidclient/-/tree/2.0.1) | GPL-3.0 | [apk](third-party/F-Droid.apk) |
 | [Aurora Store 4.8.4](https://gitlab.com/AuroraOSS/AuroraStore/-/tree/4.8.4) | GPL-3.0 | [apk](third-party/AuroraStore.apk) |
