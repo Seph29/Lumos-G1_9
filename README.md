@@ -114,13 +114,13 @@ Click **Show log** in the app and send its content. If needed, reflash the origi
 
 | Component | Licence | File |
 |---|---|---|
-| [TWRP](https://github.com/TeamWin/android_bootable_recovery) | GPL-3.0, GPL-2.0 (kernel) | [img](third-party/twrp_g1.img) |
-| [Magisk](https://github.com/topjohnwu/Magisk/tree/v30.7) | GPL-3.0 | [zip](third-party/Magisk-v30.7.zip) |
-| [F-Droid](https://gitlab.com/fdroid/fdroidclient/-/tree/2.0.1) | GPL-3.0 | [apk](third-party/F-Droid.apk) |
-| [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore/-/tree/4.8.4) | GPL-3.0 | [apk](third-party/AuroraStore.apk) |
-| [WebView Mulch](https://gitlab.com/divested-mobile/mulch/-/tree/c4c5b73fa5a599fbc61568c5ce0d2cc6d33ad4f2) | GPL-2.0, Apache-2.0, BSD-3-Clause | [apk](third-party/Mulch.apk) |
-| [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Apache-2.0 | [apk](third-party/Lawnchair.apk) |
-| [microG](https://github.com/microg/GmsCore/tree/v0.3.19.252432) ([modified](https://github.com/IsHacker003/microg_no_sigspoof/tree/6936ba3)) | Apache-2.0 | - |
+| [TWRP 3.3.1-0](https://github.com/TeamWin/android_bootable_recovery) | GPL-3.0, GPL-2.0 (kernel) | [img](third-party/twrp_g1.img) |
+| [Magisk 30.7](https://github.com/topjohnwu/Magisk/tree/v30.7) | GPL-3.0 | [zip](third-party/Magisk-v30.7.zip) |
+| [F-Droid 2.0.1](https://gitlab.com/fdroid/fdroidclient/-/tree/2.0.1) | GPL-3.0 | [apk](third-party/F-Droid.apk) |
+| [Aurora Store 4.8.4](https://gitlab.com/AuroraOSS/AuroraStore/-/tree/4.8.4) | GPL-3.0 | [apk](third-party/AuroraStore.apk) |
+| [WebView Mulch 131.0.6778.200](https://gitlab.com/divested-mobile/mulch/-/tree/c4c5b73fa5a599fbc61568c5ce0d2cc6d33ad4f2) | GPL-2.0, Apache-2.0, BSD-3-Clause | [apk](third-party/Mulch.apk) |
+| [Lawnchair 2.0-2589](https://github.com/LawnchairLauncher/lawnchair) | Apache-2.0 | [apk](third-party/Lawnchair.apk) |
+| [microG 0.3.19.252432](https://github.com/microg/GmsCore/tree/v0.3.19.252432) ([modified](https://github.com/IsHacker003/microg_no_sigspoof/tree/6936ba3)) | Apache-2.0 | - |
 | [adb, fastboot](https://developer.android.com/tools/releases/platform-tools) | Apache-2.0 | - |
 
 Licence texts, Rust libraries included: [third-party/licenses](third-party/licenses).
